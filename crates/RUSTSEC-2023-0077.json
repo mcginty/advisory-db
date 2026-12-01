@@ -1,8 +1,11 @@
 {
   "id": "RUSTSEC-2023-0077",
-  "modified": "2023-12-21T18:45:18Z",
+  "modified": "2025-10-28T06:02:18Z",
   "published": "2023-11-04T12:00:00Z",
-  "aliases": [],
+  "aliases": [
+    "CVE-2023-53157",
+    "GHSA-6ggr-cwv4-g7qg"
+  ],
   "related": [],
   "summary": "Remotely exploitable DoS condition in Rosenpass <=0.2.0",
   "details": "Affected version do this crate did not validate the size of buffers when attempting to decode messages.\n\nThis allows an attacker to trigger a panic by sending a UDP datagram with a 1 byte payload over network.\n\nThis flaw was corrected by validating the size of the buffers before attempting to decode the message.",
@@ -19,7 +22,8 @@
           "arch": [],
           "os": [],
           "functions": []
-        }
+        },
+        "affected_functions": null
       },
       "database_specific": {
         "categories": [
@@ -40,7 +44,8 @@
             }
           ]
         }
-      ]
+      ],
+      "versions": []
     }
   ],
   "references": [
